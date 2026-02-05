@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova 2026 - Contact</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+    <nav class="bg-indigo-900 text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center py-4">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <span class="font-bold text-2xl tracking-tighter">TechNova<span class="text-indigo-400">2026</span></span>
+                </div>
+                <div class="flex flex-wrap justify-center space-x-6 text-sm font-medium">
+                    <a href="index.html" class="hover:text-indigo-300 transition">Home</a>
+                    <a href="about.html" class="hover:text-indigo-300 transition">About Event</a>
+                    <a href="schedule.html" class="hover:text-indigo-300 transition">Schedule</a>
+                    <a href="highlights.html" class="hover:text-indigo-300 transition">Highlights</a>
+                    <a href="contact.html" class="bg-indigo-600 hover:bg-indigo-500 px-4 py-2 rounded-full transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8 w-full">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-slate-900">Get in Touch</h2>
+            <p class="text-slate-600 mt-2">Register for the event or ask us a question.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            
+            <div class="flex flex-col justify-center space-y-8">
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <h3 class="text-xl font-bold text-indigo-700 mb-2">Venue Address</h3>
+                    <p class="text-slate-600">City Engineering College, Block A<br>Main Campus, Tech Park Road<br>Gujarat, India - 380001</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <h3 class="text-xl font-bold text-indigo-700 mb-2">Contact Organizers</h3>
+                    <p class="text-slate-600"><span class="font-semibold">Email:</span> events@technova.edu</p>
+                    <p class="text-slate-600"><span class="font-semibold">Phone:</span> +91 98765 43210</p>
+                    <p class="text-slate-600"><span class="font-semibold">Faculty Coord:</span> Prof. Sharma</p>
+                </div>
+
+                <div class="bg-indigo-50 p-6 rounded-xl border border-indigo-100">
+                    <p class="text-indigo-800 text-sm">
+                        <strong>Note:</strong> Registration closes 2 days before the event. On-spot registration is subject to availability.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-xl">
+                <h3 class="text-2xl font-bold text-slate-800 mb-6">Registration Form</h3>
+                <form action="#" method="POST" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Full Name</label>
+                        <input type="text" placeholder="John Doe" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Email Address</label>
+                        <input type="email" placeholder="john@example.com" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none transition">
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Phone</label>
+                            <input type="tel" placeholder="+91..." class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">College/Dept</label>
+                            <input type="text" placeholder="IT Dept" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none transition">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700 mb-1">Select Interest</label>
+                        <select class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none transition bg-white">
+                            <option>General Entry</option>
+                            <option>Hackathon Participant</option>
+                            <option>Workshop Only</option>
+                        </select>
+                    </div>
+                    <div class="pt-2">
+                        <button type="button" class="w-full bg-indigo-600 text-white font-bold py-3 rounded-lg hover:bg-indigo-700 transition shadow-lg transform hover:-translate-y-0.5">
+                            Submit Registration
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="mb-2 text-white font-semibold">TechNova 2026</p>
+            <p class="mb-2 text-white font-semibold">Designed & Developed by Sushil Patel B.Tech IT – Semester 6 </p>
+            <p class="text-sm">&copy; 2026 Department of Information Technology. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
